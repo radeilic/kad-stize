@@ -6,10 +6,10 @@ For now, this repository only has the data that the app downloads.
 
 | File | Content |
 |---|---|
-| `data/updated.txt` | When the data was last updated, in UTC |
+| `data/last-updated.txt` | When the data was last updated, in UTC |
 | `data/data.zip` | Bus stops, lines and arrival times |
 
-The app reads `updated.txt` first. It downloads `data.zip` only when the data is newer than what it already has.
+The app reads `last-updated.txt` first. It downloads `data.zip` only when the data is newer than what it already has.
 
 ## Good to know
 
